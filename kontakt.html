@@ -103,7 +103,7 @@ footer a{color:#f3e9d7;text-decoration:underline}
 <a href="https://www.facebook.com/profile.php?id=61597400490715">Facebook SMADREW</a>
 </div></div></div>
 <nav class="cats"><div class="wrap">
-<a href="domki-letniskowe.html">Domki letniskowe</a><a href="garaze.html">Garaże</a><a href="oferta.html">Domy całoroczne</a><a href="oferta.html">Wiaty i pergole</a><a href="oferta.html">Tarasy</a><a href="oferta.html">Ogrody zimowe</a><a href="zestawy.html">Do samodzielnego montażu</a><a href="technologia.html">Technologia</a><a href="realizacje.html">Realizacje</a><a href="kontakt.html">Kontakt</a>
+<a href="domki-letniskowe.html">Domki letniskowe</a><a href="garaze.html">Garaże</a><a href="domy-caloroczne.html">Domy całoroczne</a><a href="wiaty-pergole.html">Wiaty i pergole</a><a href="tarasy.html">Tarasy</a><a href="ogrody-zimowe.html">Ogrody zimowe</a><a href="zestawy.html">Do samodzielnego montażu</a><a href="technologia.html">Technologia</a><a href="realizacje.html">Realizacje</a><a href="kontakt.html">Kontakt</a>
 </div></nav>
 <div class="wrap"><div class="crumbs"><a href="index.html">Strona główna</a> / Kontakt</div></div>
 <main class="wrap">
@@ -112,6 +112,29 @@ footer a{color:#f3e9d7;text-decoration:underline}
 <div class="big">Planujesz budynek z balika?</div>
 <p class="sub">Napisz miejscowość montażu i co chcesz postawić, a przygotujemy wycenę bez zobowiązań.</p>
 <div class="row"><a class="btn" href="tel:+48720802949">ZADZWOŃ 720 802 949</a><a class="btn ghost" href="mailto:smadrew.kontakt@gmail.com">smadrew.kontakt@gmail.com</a></div>
+</section>
+<section class="panel">
+<div class="label">Formularz</div>
+<h2>Zapytaj o wycenę</h2>
+<p class="sub">Wypełnij pola i wyślij. Otworzy się Twój program pocztowy z gotową wiadomością do nas, wystarczy ją wysłać.</p>
+<div style="display:grid;gap:14px;margin-top:20px;max-width:560px">
+<label>Co chcesz postawić?<br><select id="f-co" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff8ec;font:inherit">
+<option>Domek letniskowy</option><option>Garaż</option><option>Dom całoroczny</option><option>Wiata / pergola</option><option>Taras</option><option>Ogród zimowy</option>
+<option>Zestaw do samodzielnego montażu: kuchnia ogrodowa</option><option>Zestaw do samodzielnego montażu: zabudowa jacuzzi</option>
+<option>Zestaw do samodzielnego montażu: pawilon dla psa</option><option>Zestaw do samodzielnego montażu: daszek nad drzwi</option><option>Coś innego</option></select></label>
+<label>Imię i nazwisko<br><input id="f-imie" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff8ec;font:inherit"></label>
+<label>Telefon<br><input id="f-tel" type="tel" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff8ec;font:inherit"></label>
+<label>Miejscowość montażu<br><input id="f-miejsc" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff8ec;font:inherit"></label>
+<label>Wiadomość (wymiar, termin, pytania)<br><textarea id="f-wiad" rows="4" style="width:100%;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff8ec;font:inherit"></textarea></label>
+<button class="btn" id="f-send" style="border:0;cursor:pointer;font:inherit">WYŚLIJ ZAPYTANIE</button>
+</div>
+<script>
+document.getElementById('f-send').addEventListener('click',function(){
+var co=document.getElementById('f-co').value;
+var body='Co chcę postawić: '+co+'\nImię i nazwisko: '+document.getElementById('f-imie').value+'\nTelefon: '+document.getElementById('f-tel').value+'\nMiejscowość montażu: '+document.getElementById('f-miejsc').value+'\n\n'+document.getElementById('f-wiad').value;
+window.location.href='mailto:smadrew.kontakt@gmail.com?subject='+encodeURIComponent('Zapytanie o wycenę: '+co)+'&body='+encodeURIComponent(body);
+});
+</script>
 </section>
 </main>
 <footer><div class="wrap">
