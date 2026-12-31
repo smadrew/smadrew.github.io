@@ -76,36 +76,41 @@ footer a{color:#f3e9d7;text-decoration:underline}
 #menuPanel .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:8px}
 #menuPanel a{padding:12px 2px;border-bottom:1px solid var(--line);font-weight:600}
 #menuPanel a:last-child{border-bottom:0}
+.crumbs{color:#cdbb9c;font-size:13px;padding:18px 2px 0}
+.crumbs a{text-decoration:underline}
+.pagehead{color:#f3e9d7;padding:10px 2px 4px}
+.pagehead h1{font-size:clamp(26px,5vw,40px)}
+.pagehead p{color:#cdbb9c;max-width:640px;margin-top:8px}
+.prose p{color:var(--muted);margin:12px 0;max-width:760px}
+.prose h3{margin:26px 0 4px;font-size:19px}
+.wide{width:100%;height:340px;object-fit:cover;display:block;border-radius:4px;margin:20px 0}
 </style>
 </head>
 <body>
-<div class="logo-top"><img src="img/logo-banner.jpg" alt="SMADREW — Z drewna tworzymy więcej. Domy z balika. Trwałość i niepowtarzalny klimat"></div>
+<div class="logo-top"><a href="index.html"><img src="img/logo-banner.jpg" alt="SMADREW — Z drewna tworzymy więcej. Domy z balika. Trwałość i niepowtarzalny klimat"></a></div>
 <div class="menubar"><div class="wrap">
 <button id="menuBtn" aria-expanded="false">☰ MENU</button>
 <a class="mb-tel" href="tel:+48720802949">☎ 720 802 949</a>
 </div>
 <div id="menuPanel" hidden><div class="wrap">
-<a href="#modele">Modele standardowe z ceną</a>
-<a href="#oferta">Kategorie: domki, garaże, domy całoroczne</a>
-<a href="#jak">Jak budujemy</a>
-<a href="#realizacje">Realizacje</a>
-<a href="#kontakt">Kontakt i wycena</a>
+<a href="index.html">Strona główna</a>
+<a href="modele.html">Modele standardowe z ceną</a>
+<a href="oferta.html">Oferta: domki, garaże, domy całoroczne</a>
+<a href="technologia.html">Technologia: jak powstaje dom z balika</a>
+<a href="realizacje.html">Realizacje</a>
+<a href="kontakt.html">Kontakt i wycena</a>
 <a href="https://www.facebook.com/profile.php?id=61597400490715">Facebook SMADREW</a>
 </div></div></div>
-
 <nav class="cats"><div class="wrap">
-<a href="#modele">Domki letniskowe</a><a href="#modele">Garaże</a><a href="#oferta">Domy całoroczne</a><a href="#oferta">Wiaty i pergole</a><a href="#oferta">Tarasy</a><a href="#oferta">Ogrody zimowe</a><a href="#jak">Jak budujemy</a><a href="#realizacje">Realizacje</a>
+<a href="modele.html">Domki letniskowe</a><a href="modele.html">Garaże</a><a href="oferta.html">Domy całoroczne</a><a href="oferta.html">Wiaty i pergole</a><a href="oferta.html">Tarasy</a><a href="oferta.html">Ogrody zimowe</a><a href="technologia.html">Technologia</a><a href="realizacje.html">Realizacje</a><a href="kontakt.html">Kontakt</a>
 </div></nav>
-
 <div class="wrap hero">
 <div class="under">
 <div><h1>Z drewna tworzymy więcej.</h1><p>Budujemy z balika łączonego tradycyjnie na węgły. Od stycznia 2027 z własnej produkcji: producent i wykonawca w jednym.</p></div>
 <a class="btn" href="tel:+48720802949">ZADZWOŃ 720 802 949</a>
 </div>
 </div>
-
 <main class="wrap">
-
 <section class="panel" id="modele">
 <div class="label">Modele standardowe</div>
 <h2>Gotowe modele z ceną</h2>
@@ -131,60 +136,37 @@ footer a{color:#f3e9d7;text-decoration:underline}
 </div></article>
 </div>
 </section>
-
 <section class="panel" id="oferta">
 <div class="label">Oferta</div>
 <h2>Kategorie</h2>
 <p class="sub">Ściany układamy warstwa po warstwie z litego drewna, a narożniki łączymy na węgły, więc cała bryła pracuje jak jedna konstrukcja.</p>
 <div class="catgrid">
-<a href="#modele">Domki letniskowe<span>model 35 m² i na wymiar</span></a>
-<a href="#modele">Garaże<span>model 6 × 6 m i na wymiar</span></a>
-<a href="#kontakt">Domy całoroczne<span>projekt indywidualny</span></a>
-<a href="#kontakt">Wiaty i pergole<span>na wymiar</span></a>
-<a href="#kontakt">Tarasy<span>na wymiar</span></a>
-<a href="#realizacje">Ogrody zimowe<span>na wymiar</span></a>
+<a href="modele.html">Domki letniskowe<span>model 35 m² i na wymiar</span></a>
+<a href="modele.html">Garaże<span>model 6 × 6 m i na wymiar</span></a>
+<a href="kontakt.html">Domy całoroczne<span>projekt indywidualny</span></a>
+<a href="kontakt.html">Wiaty i pergole<span>na wymiar</span></a>
+<a href="kontakt.html">Tarasy<span>na wymiar</span></a>
+<a href="realizacje.html">Ogrody zimowe<span>na wymiar</span></a>
 </div>
 </section>
-
-<section class="panel" id="jak">
-<div class="label">Jak budujemy</div>
-<h2>Od produkcji do przekazania</h2>
-<div class="steps">
-<div class="step"><b>1. Produkcja</b><p>Drukujemy projekt, docinamy balik co do milimetra, frezujemy zamki i otwory pod okna i drzwi, wycinamy więźbę. Elementy z etykietami jadą w paczkach na działkę.</p></div>
-<div class="step"><b>2. Podwaliny</b><p>Izolujemy drewno od podłoża i układamy podwaliny oraz legary, pierwszą, nośną warstwę konstrukcji.</p></div>
-<div class="step"><b>3. Ściany</b><p>Ściany rosną warstwa po warstwie, narożniki łączymy na węgły, otwory są już wycięte. Bez docinania „na oko”.</p></div>
-<div class="step"><b>4. Dach i wykończenie</b><p>Zamykamy dach, montujemy okna, drzwi i listwy, sprzątamy i przekazujemy budynek.</p></div>
-</div>
+<section class="panel">
+<div class="label">Technologia</div>
+<h2>Jak powstaje dom z balika</h2>
+<p class="sub">Projekt, produkcja co do milimetra, ściany łączone na węgły i montaż w ok. 5–7 dni roboczych. Zobacz cały proces krok po kroku.</p>
+<p style="margin-top:18px"><a class="btn" href="technologia.html">ZOBACZ TECHNOLOGIĘ</a></p>
 </section>
-
-<section class="panel" id="realizacje">
-<div class="label">Realizacje</div>
-<h2>Prawdziwe zdjęcia z budów</h2>
-<div class="gal">
-<img src="img/kuchnia.jpg" alt="Kuchnia z wyspą i antresolą w domu z balika">
-<img src="img/bukowina.jpg" alt="Ogród zimowy w Bukowinie Tatrzańskiej">
-<img src="img/noc.jpg" alt="Domek z balika nocą">
-<img src="img/zamek.jpg" alt="Zamek wyfrezowany w baliku, zbliżenie">
-<img src="img/uklad.jpg" alt="Układ pomieszczeń domku z góry podczas budowy">
-<img src="img/hero.jpg" alt="Domek z balika nocą, oświetlona elewacja">
-</div>
-</section>
-
 <section class="panel contact" id="kontakt">
 <div class="label">Kontakt</div>
 <div class="big">Planujesz budynek z balika?</div>
 <p class="sub">Napisz miejscowość montażu i co chcesz postawić, a przygotujemy wycenę bez zobowiązań.</p>
 <div class="row"><a class="btn" href="tel:+48720802949">ZADZWOŃ 720 802 949</a><a class="btn ghost" href="mailto:smadrew.kontakt@gmail.com">smadrew.kontakt@gmail.com</a></div>
 </section>
-
 </main>
-
 <footer><div class="wrap">
 <span>SMADREW · DOMY Z BALIKA · Skoczów</span>
 <span>Działamy w całej Polsce · <a href="https://www.facebook.com/profile.php?id=61597400490715">Facebook</a></span>
 </div></footer>
-
-<div class="callbar"><a href="tel:+48720802949">☎ 720 802 949</a><a href="mailto:smadrew.kontakt@gmail.com">ZAPYTAJ O WYCENĘ</a></div>
+<div class="callbar"><a href="tel:+48720802949">☎ 720 802 949</a><a href="kontakt.html">ZAPYTAJ O WYCENĘ</a></div>
 <script>
 var b=document.getElementById('menuBtn'),p=document.getElementById('menuPanel');
 b.addEventListener('click',function(){var open=p.hidden;p.hidden=!open;b.setAttribute('aria-expanded',open);b.textContent=open?'✕ ZAMKNIJ':'☰ MENU';});

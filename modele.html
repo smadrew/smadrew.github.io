@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modele standardowe | SMADREW — Domy z balika</title>
+<meta name="description" content="SMADREW. Domy z balika łączonego na węgły: domy całoroczne, domki letniskowe, garaże, wiaty, pergole, tarasy i ogrody zimowe. Cała Polska, transport i montaż w cenie.">
+<style>
+:root{--wood:#241a10;--wood2:#332416;--sand:#f6ecda;--sand2:#efe0c6;--ink:#2a1d10;--muted:#7c6a52;--line:#ddcba9;--accent:#c47b12;--accent2:#9a5f08}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.55;background:#1d140b;background-image:repeating-linear-gradient(180deg,rgba(255,214,150,.04) 0 2px,transparent 2px 46px,rgba(0,0,0,.4) 46px 48px),linear-gradient(180deg,#2e2114,#1d140b)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--accent2);color:#fff;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;gap:6px}
+.topbar b{letter-spacing:.06em}
+header{background:var(--sand)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo img{height:64px;display:block}
+.icons{display:flex;gap:26px;text-align:center}
+.icons a{font-size:11px;letter-spacing:.12em;font-weight:600;color:var(--ink)}
+.icons .ic{display:block;font-size:24px;line-height:1.2}
+.cats{background:var(--sand2);border-top:1px solid var(--line);border-bottom:2px solid var(--accent)}
+.cats .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:0;padding-bottom:0}
+.cats a{white-space:nowrap;padding:13px 16px;font-size:14px;font-weight:600}
+.cats a:hover{background:var(--sand)}
+.hero{padding:26px 0 6px}
+.hero img{width:100%;display:block;border-radius:6px}
+.hero .under{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 2px 6px;color:#f3e9d7;flex-wrap:wrap}
+.hero h1{font-size:clamp(22px,4vw,32px);font-weight:700}
+.hero p{color:#cdbb9c;max-width:560px}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 26px;border-radius:4px;letter-spacing:.04em}
+.btn:hover{background:var(--accent2)}
+main{padding:30px 0 10px}
+.panel{background:var(--sand);border-radius:6px;padding:28px 24px;margin-bottom:26px}
+.label{color:var(--accent2);letter-spacing:.28em;font-size:11px;font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(22px,4vw,30px);margin:8px 0 6px}
+.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:22px}
+.card{background:#fff8ec;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .body{padding:18px;display:flex;flex-direction:column;flex:1}
+.card .cat{font-size:11px;letter-spacing:.18em;color:var(--accent2);font-weight:700;text-transform:uppercase}
+.card h3{font-size:18px;margin:6px 0}
+.card p{color:var(--muted);font-size:14px;flex:1}
+.buy{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.price{font-size:22px;font-weight:800;color:var(--accent2)}
+.price small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+.buy .btn{padding:12px 18px;font-size:14px}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}
+.catgrid a{background:#fff8ec;border:1px solid var(--line);border-radius:6px;padding:20px 16px;font-weight:700}
+.catgrid span{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:22px}
+.step b{color:var(--accent2);letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.step p{color:var(--muted);font-size:14px;margin-top:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.gal img{width:100%;height:240px;object-fit:cover;display:block;border-radius:4px}
+.contact{text-align:left}
+.contact .big{font-size:clamp(24px,5vw,36px);font-weight:800;margin:8px 0}
+.contact .row{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+.btn.ghost{background:transparent;color:var(--accent2);border:2px solid var(--accent)}
+footer{color:#cdbb9c;font-size:13px;padding:26px 0 90px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#f3e9d7;text-decoration:underline}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--sand);border-top:2px solid var(--accent);display:none}
+.callbar a{flex:1;text-align:center;padding:15px;font-weight:800}
+.callbar a+a{background:var(--accent);color:#fff}
+@media(max-width:700px){.logo img{height:48px}.icons{gap:18px}.callbar{display:flex}}
+.logo-top{background:#120c06}
+.logo-top img{width:100%;max-width:1080px;margin:0 auto;display:block}
+.menubar{background:var(--sand);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.menubar .wrap{display:flex;justify-content:space-between;align-items:center}
+#menuBtn{background:none;border:0;font:inherit;font-weight:800;letter-spacing:.12em;padding:14px 0;cursor:pointer;color:var(--ink)}
+.mb-tel{font-weight:800;color:var(--accent2)}
+#menuPanel{border-top:1px solid var(--line);background:var(--sand2)}
+#menuPanel .wrap{display:flex;flex-direction:column;padding-top:8px;padding-bottom:8px}
+#menuPanel a{padding:12px 2px;border-bottom:1px solid var(--line);font-weight:600}
+#menuPanel a:last-child{border-bottom:0}
+.crumbs{color:#cdbb9c;font-size:13px;padding:18px 2px 0}
+.crumbs a{text-decoration:underline}
+.pagehead{color:#f3e9d7;padding:10px 2px 4px}
+.pagehead h1{font-size:clamp(26px,5vw,40px)}
+.pagehead p{color:#cdbb9c;max-width:640px;margin-top:8px}
+.prose p{color:var(--muted);margin:12px 0;max-width:760px}
+.prose h3{margin:26px 0 4px;font-size:19px}
+.wide{width:100%;height:340px;object-fit:cover;display:block;border-radius:4px;margin:20px 0}
+</style>
+</head>
+<body>
+<div class="logo-top"><a href="index.html"><img src="img/logo-banner.jpg" alt="SMADREW — Z drewna tworzymy więcej. Domy z balika. Trwałość i niepowtarzalny klimat"></a></div>
+<div class="menubar"><div class="wrap">
+<button id="menuBtn" aria-expanded="false">☰ MENU</button>
+<a class="mb-tel" href="tel:+48720802949">☎ 720 802 949</a>
+</div>
+<div id="menuPanel" hidden><div class="wrap">
+<a href="index.html">Strona główna</a>
+<a href="modele.html">Modele standardowe z ceną</a>
+<a href="oferta.html">Oferta: domki, garaże, domy całoroczne</a>
+<a href="technologia.html">Technologia: jak powstaje dom z balika</a>
+<a href="realizacje.html">Realizacje</a>
+<a href="kontakt.html">Kontakt i wycena</a>
+<a href="https://www.facebook.com/profile.php?id=61597400490715">Facebook SMADREW</a>
+</div></div></div>
+<nav class="cats"><div class="wrap">
+<a href="modele.html">Domki letniskowe</a><a href="modele.html">Garaże</a><a href="oferta.html">Domy całoroczne</a><a href="oferta.html">Wiaty i pergole</a><a href="oferta.html">Tarasy</a><a href="oferta.html">Ogrody zimowe</a><a href="technologia.html">Technologia</a><a href="realizacje.html">Realizacje</a><a href="kontakt.html">Kontakt</a>
+</div></nav>
+<div class="wrap"><div class="crumbs"><a href="index.html">Strona główna</a> / Modele</div></div>
+<main class="wrap">
+<section class="panel" id="modele">
+<div class="label">Modele standardowe</div>
+<h2>Gotowe modele z ceną</h2>
+<p class="sub">Ceny informacyjne, z transportem i montażem. Każdą realizację wyceniamy indywidualnie pod klienta, możliwy inny wymiar i projekt własny.</p>
+<div class="grid">
+<article class="card"><img src="img/domek.jpg" alt="Domek letniskowy z tarasem z balika">
+<div class="body"><div class="cat">Domki letniskowe</div>
+<h3>Domek letniskowy z tarasem 35 m²</h3>
+<p>7 × 5 m, balik 44 mm na węgły. Konstrukcja, więźba, podwaliny i legary, deski podłogowe, podbitka, dach z gontu, obróbki i elementy montażowe. Montaż ok. 5–7 dni roboczych.</p>
+<div class="buy"><div class="price">49 900 zł<small>model standardowy</small></div><a class="btn" href="mailto:smadrew.kontakt@gmail.com?subject=Wycena:%20domek%20letniskowy%2035%20m%C2%B2">ZAPYTAJ O WYCENĘ</a></div>
+</div></article>
+<article class="card"><img src="img/garaz.jpg" alt="Garaż drewniany 6 na 6 metrów z balika">
+<div class="body"><div class="cat">Garaże</div>
+<h3>Garaż drewniany 6 × 6 m</h3>
+<p>36 m², balik 44 mm na węgły. Konstrukcja, więźba, podbitka, dach z gontu, obróbki i elementy montażowe. Montaż ok. 5–7 dni roboczych.</p>
+<div class="buy"><div class="price">43 500 zł<small>model standardowy</small></div><a class="btn" href="mailto:smadrew.kontakt@gmail.com?subject=Wycena:%20gara%C5%BC%206x6">ZAPYTAJ O WYCENĘ</a></div>
+</div></article>
+<article class="card"><img src="img/dom-pietrowy.jpg" alt="Piętrowy dom z balika z tarasem">
+<div class="body"><div class="cat">Domy całoroczne</div>
+<h3>Dom całoroczny z balika</h3>
+<p>Projekt indywidualny, balik 44, 60, 80 lub 160 mm łączony na węgły. Pierwsze realizacje domów jednorodzinnych mamy za sobą i w trakcie.</p>
+<div class="buy"><div class="price">wycena<small>indywidualna</small></div><a class="btn" href="mailto:smadrew.kontakt@gmail.com?subject=Wycena:%20dom%20ca%C5%82oroczny">ZAPYTAJ O WYCENĘ</a></div>
+</div></article>
+</div>
+</section>
+<section class="panel contact" id="kontakt">
+<div class="label">Kontakt</div>
+<div class="big">Planujesz budynek z balika?</div>
+<p class="sub">Napisz miejscowość montażu i co chcesz postawić, a przygotujemy wycenę bez zobowiązań.</p>
+<div class="row"><a class="btn" href="tel:+48720802949">ZADZWOŃ 720 802 949</a><a class="btn ghost" href="mailto:smadrew.kontakt@gmail.com">smadrew.kontakt@gmail.com</a></div>
+</section>
+</main>
+<footer><div class="wrap">
+<span>SMADREW · DOMY Z BALIKA · Skoczów</span>
+<span>Działamy w całej Polsce · <a href="https://www.facebook.com/profile.php?id=61597400490715">Facebook</a></span>
+</div></footer>
+<div class="callbar"><a href="tel:+48720802949">☎ 720 802 949</a><a href="kontakt.html">ZAPYTAJ O WYCENĘ</a></div>
+<script>
+var b=document.getElementById('menuBtn'),p=document.getElementById('menuPanel');
+b.addEventListener('click',function(){var open=p.hidden;p.hidden=!open;b.setAttribute('aria-expanded',open);b.textContent=open?'✕ ZAMKNIJ':'☰ MENU';});
+p.addEventListener('click',function(e){if(e.target.tagName==='A'){p.hidden=true;b.textContent='☰ MENU';b.setAttribute('aria-expanded','false');}});
+</script>
+</body>
+</html>
